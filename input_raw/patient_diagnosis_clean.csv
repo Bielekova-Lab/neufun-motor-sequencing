@@ -1,0 +1,296 @@
+patientcode,sex,diagnosis,diagnosis_category
+PT228,Female,MS,RR-MS
+PT229,Female,MS,RR-MS
+PT230,Male,MS,RR-MS
+PT231,Male,MS,RR-MS
+PT232,Female,MS,RR-MS
+PT233,Female,MS,SP-MS
+PT234,Female,MS,RR-MS
+PT235,Female,MS,RR-MS
+PT236,Male,MS,PP-MS
+PT237,Male,MS,SP-MS
+PT238,Male,MS,RR-MS
+PT239,Female,MS,RR-MS
+PT240,Female,MS,RR-MS
+PT241,Female,MS,RR-MS
+PT242,Male,MS,SP-MS
+PT243,Female,MS,SP-MS
+PT244,Female,MS,RR-MS
+PT158,Female,MS,SP-MS
+PT159,Male,MS,RR-MS
+PT160,Female,MS,RR-MS
+PT161,Male,MS,PP-MS
+PT162,Female,MS,RR-MS
+PT163,Female,MS,RR-MS
+PT164,Female,MS,RR-MS
+PT165,Female,MS,RR-MS
+PT166,Female,MS,RR-MS
+PT167,Male,MS,RR-MS
+PT168,Female,MS,RR-MS
+PT169,Male,MS,SP-MS
+PT170,Female,NIND,Ischemic-gliotic changes
+PT171,Female,MS,PP-MS
+PT172,Male,MS,PP-MS
+PT173,Male,MS,RR-MS
+PT174,Male,MS,RR-MS
+PT175,Male,MS,RR-MS
+PT176,Male,MS,SP-MS
+PT177,Male,MS,PP-MS
+PT178,Female,MS,SP-MS
+PT179,Female,MS,SP-MS
+PT180,Female,MS,PP-MS
+PT181,Male,MS,RR-MS
+PT182,Female,MS,RR-MS
+PT183,Female,MS,SP-MS
+PT184,Female,MS,PP-MS
+PT185,Male,MS,SP-MS
+PT186,Male,MS,RR-MS
+PT187,Female,MS,RR-MS
+PT188,Female,MS,PP-MS
+PT189,Male,MS,RR-MS
+PT190,Female,MS,RR-MS
+PT191,Female,NIND,Vascular/Ischemic disorder
+PT192,Female,MS,RR-MS
+PT193,Male,MS,RR-MS
+PT194,Female,MS,RR-MS
+PT195,Male,MS,RR-MS
+PT196,Female,MS,SP-MS
+PT197,Female,MS,PP-MS
+PT198,Female,MS,RR-MS
+PT199,Female,CIS,Other
+PT200,Female,MS,PP-MS
+PT201,Female,MS,RR-MS
+PT202,Male,MS,RR-MS
+PT203,Female,MS,SP-MS
+PT204,Female,MS,PP-MS
+PT205,Female,MS,SP-MS
+PT206,Female,MS,PP-MS
+PT207,Male,MS,RR-MS
+PT208,Male,MS,SP-MS
+PT209,Male,MS,RR-MS
+PT210,Female,MS,PP-MS
+PT211,Female,MS,PP-MS
+PT212,Male,MS,PP-MS
+PT213,Male,MS,PP-MS
+PT214,Male,MS,SP-MS
+PT215,Male,MS,PP-MS
+PT216,Male,MS,SP-MS
+PT217,Female,MS,SP-MS
+PT218,Male,OIND,Other
+PT219,Female,MS,PP-MS
+PT220,Female,MS,SP-MS
+PT221,Female,MS,PP-MS
+PT222,Female,OIND,Other
+PT223,Female,MS,SP-MS
+PT224,Female,MS,SP-MS
+PT225,Female,MS,RR-MS
+PT226,Male,MS,PP-MS
+PT227,Male,MS,PP-MS
+PT245,Female,Healthy Donor,NA
+PT246,Male,Healthy Donor,NA
+PT247,Female,MS,PP-MS
+PT248,Female,MS,PP-MS
+PT249,Male,MS,PP-MS
+PT252,Male,MS,SP-MS
+PT253,Female,MS,PP-MS
+PT251,Male,MS,PP-MS
+PT250,Male,MS,PP-MS
+PT254,Female,MS,SP-MS
+PT255,Male,MS,RR-MS
+PT256,Female,MS,RR-MS
+PT257,Male,NIND,Other
+PT259,Male,MS,RR-MS
+PT258,Male,Healthy Donor,NA
+PT260,Female,MS,RR-MS
+PT267,Female,MS,SP-MS
+PT261,Female,MS,RR-MS
+PT262,Female,Healthy Donor,NA
+PT264,Female,MS,PP-MS
+PT265,Female,MS,PP-MS
+PT266,Male,MS,PP-MS
+PT263,Female,MS,RR-MS
+PT268,Male,MS,PP-MS
+PT269,Male,MS,SP-MS
+PT270,Female,MS,RR-MS
+PT271,Female,MS,SP-MS
+PT272,Female,NIND,Other
+PT002,Female,MS,PP-MS
+PT273,Female,NIND,NA
+PT001,Male,MS,RR-MS
+PT003,Female,MS,PP-MS
+PT004,Female,MS,SP-MS
+PT010,Male,MS,SP-MS
+PT005,Female,MS,PP-MS
+PT006,Male,OIND,CNS auto-inflammatory diseases
+PT007,Male,MS,RR-MS
+PT011,Female,MS,RR-MS
+PT009,Female,MS,PP-MS
+PT008,Female,MS,SP-MS
+PT013,Male,MS,SP-MS
+PT021,Female,MS,RR-MS
+PT017,Female,MS,SP-MS
+PT014,Female,MS,SP-MS
+PT012,Female,MS,RR-MS
+PT035,Male,MS,RR-MS
+PT025,Female,MS,RR-MS
+PT030,Female,MS,RR-MS
+PT015,Male,MS,PP-MS
+PT020,Male,MS,SP-MS
+PT024,Male,MS,PP-MS
+PT018,Male,MS,SP-MS
+PT023,Female,MS,RR-MS
+PT019,Female,MS,SP-MS
+PT016,Male,MS,PP-MS
+PT028,Female,MS,RR-MS
+PT026,Female,MS,PP-MS
+PT022,Male,MS,SP-MS
+PT027,Female,OIND,SLE (Systemic Lupus Erythematosus)
+PT033,Female,MS,RR-MS
+PT031,Female,MS,SP-MS
+PT032,Female,NIND,Other
+PT036,Female,MS,SP-MS
+PT029,Male,OIND,Other
+PT034,Male,MS,RR-MS
+PT037,Male,MS,RR-MS
+PT039,Female,MS,PP-MS
+PT040,Female,MS,RR-MS
+PT041,Male,MS,RR-MS
+PT038,Male,OIND,SLE (Systemic Lupus Erythematosus)
+PT044,Female,OIND,Sarcoid
+PT057,Male,OIND,NMO (Neuromyelitis optica)
+PT048,Female,MS,RR-MS
+PT047,Female,MS,RR-MS
+PT084,Male,Healthy Donor,NA
+PT062,Female,NIND,Other
+PT042,Female,MS,RR-MS
+PT043,Female,MS,RR-MS
+PT045,Male,MS,PP-MS
+PT046,Female,MS,PP-MS
+PT117,Female,NIND,Migraine
+PT052,Female,NIND,Other
+PT049,Male,MS,SP-MS
+PT054,Female,OIND,Other
+PT058,Female,MS,SP-MS
+PT051,Male,CIS,Fulfills MS Diagnostic Criteria
+PT050,Male,NIND,Other
+PT056,Female,MS,RR-MS
+PT059,Female,NIND,Other
+PT053,Male,OIND,Other
+PT060,Female,MS,SP-MS
+PT055,Female,MS,RR-MS
+PT113,Male,MS,RR-MS
+PT072,Female,RIS,Fulfills MS Diagnostic Criteria
+PT061,Male,NIND,Other
+PT063,Female,MS,PP-MS
+PT068,Female,MS,RR-MS
+PT064,Female,CIS,Other
+PT067,Female,OIND,Other
+PT065,Female,MS,RR-MS
+PT073,Female,MS,SP-MS
+PT066,Female,MS,RR-MS
+PT082,Female,MS,PP-MS
+PT091,Male,MS,PP-MS
+PT071,Male,MS,RR-MS
+PT070,Female,MS,RR-MS
+PT069,Female,MS,RR-MS
+PT074,Male,MS,SP-MS
+PT083,Female,OIND,SLE (Systemic Lupus Erythematosus)
+PT090,Female,MS,SP-MS
+PT075,Male,MS,PP-MS
+PT078,Female,MS,PP-MS
+PT080,Female,MS,RR-MS
+PT079,Male,MS,RR-MS
+PT144,Female,MS,SP-MS
+PT081,Female,MS,PP-MS
+PT076,Female,Healthy Donor,NA
+PT077,Male,Healthy Donor,NA
+PT087,Female,MS,RR-MS
+PT143,Male,OIND,CNS infectious disorders
+PT098,Female,OIND,NMO (Neuromyelitis optica)
+PT086,Female,MS,RR-MS
+PT088,Male,NIND,Other
+PT085,Male,Healthy Donor,NA
+PT095,Female,NIND,Other
+PT111,Female,NIND,Vascular/Ischemic disorder
+PT089,Male,Healthy Donor,NA
+PT093,Female,MS,RR-MS
+PT092,Male,Healthy Donor,NA
+PT097,Female,MS,SP-MS
+PT100,Female,MS,RR-MS
+PT122,Male,MS,RR-MS
+PT099,Male,MS,PP-MS
+PT094,Male,OIND,SLE (Systemic Lupus Erythematosus)
+PT110,Female,OIND,SLE (Systemic Lupus Erythematosus)
+PT125,Female,Healthy Donor,NA
+PT096,Male,NIND,Other
+PT109,Female,MS,RR-MS
+PT107,Female,MS,RR-MS
+PT102,Male,OIND,Other
+PT104,Female,MS,RR-MS
+PT106,Female,NIND,Other
+PT103,Female,NIND,Other
+PT108,Female,NIND,Other
+PT101,Male,MS,PP-MS
+PT130,Female,MS,RR-MS
+PT112,Female,NIND,Other
+PT105,Female,MS,RR-MS
+PT116,Female,CIS,TM (Tranverse Myelitis)
+PT114,Male,MS,RR-MS
+PT119,Male,MS,PP-MS
+PT118,Female,MS,SP-MS
+PT115,Male,MS,RR-MS
+PT126,Female,OIND,SLE (Systemic Lupus Erythematosus)
+PT120,Female,MS,RR-MS
+PT141,Female,MS,SP-MS
+PT121,Female,OIND,CNS infectious disorders
+PT123,Female,MS,RR-MS
+PT124,Male,MS,RR-MS
+PT127,Female,MS,SP-MS
+PT128,Female,CIS,Other
+PT131,Female,NIND,Other
+PT129,Female,NIND,Other
+PT132,Male,MS,RR-MS
+PT133,Male,MS,SP-MS
+PT134,Female,CIS,TM (Tranverse Myelitis)
+PT135,Female,MS,SP-MS
+PT136,Female,NIND,Other
+PT137,Male,MS,RR-MS
+PT138,Female,MS,RR-MS
+PT139,Male,NIND,Other
+PT142,Female,MS,SP-MS
+PT140,Female,MS,RR-MS
+PT145,Male,CIS,Other
+PT146,Female,NIND,Other
+PT147,Male,MS,RR-MS
+PT148,Female,OIND,Other
+PT149,Female,MS,SP-MS
+PT150,Female,MS,RR-MS
+PT151,Male,MS,PP-MS
+PT152,Male,MS,SP-MS
+PT153,Female,MS,RR-MS
+PT154,Female,MS,SP-MS
+PT155,Female,MS,RR-MS
+PT156,Male,OIND,NMO (Neuromyelitis optica)
+PT157,Female,MS,RR-MS
+PT293,NA,Healthy Donor,NA
+PT279,NA,Healthy Donor,NA
+PT296,NA,Healthy Donor,NA
+PT287,NA,Healthy Donor,NA
+PT277,NA,Healthy Donor,NA
+PT289,NA,Healthy Donor,NA
+PT295,NA,Healthy Donor,NA
+PT278,NA,Healthy Donor,NA
+PT286,NA,Healthy Donor,NA
+PT276,NA,Healthy Donor,NA
+PT280,NA,Healthy Donor,NA
+PT288,NA,Healthy Donor,NA
+PT281,NA,Healthy Donor,NA
+PT290,NA,Healthy Donor,NA
+PT282,NA,Healthy Donor,NA
+PT292,NA,Healthy Donor,NA
+PT283,NA,Healthy Donor,NA
+PT294,NA,Healthy Donor,NA
+PT291,NA,Healthy Donor,NA
+PT284,NA,Healthy Donor,NA
+PT285,NA,Healthy Donor,NA
+PT275,NA,Healthy Donor,NA
