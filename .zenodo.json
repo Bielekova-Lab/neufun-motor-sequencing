@@ -1,0 +1,46 @@
+{
+  "title": "Digitizing Luria's fist-edge-palm test: smartphone motor sequencing captures deficits in movement timing and execution in multiple sclerosis — data and code",
+  "upload_type": "dataset",
+  "description": "De-identified data and complete analysis code for the article \"Digitizing Luria's fist-edge-palm test: smartphone motor sequencing captures deficits in movement timing and execution in multiple sclerosis\" (PLOS Digital Health, manuscript PDIG-D-26-01713). The archive reproduces every analysis, table and figure of the article and its supplement (bash run_package.sh). scripts/pipeline_clean/PSEUDOCODE.md describes every processing step, from the on-phone shape recognizer to the analysis datasets, with all parameters. Participant codes are anonymous and all dates are shifted by a constant number of days. Code: MIT license; data: CC BY 4.0.",
+  "creators": [
+    {
+      "name": "Kosa, Peter",
+      "affiliation": "Neuroimmunological Diseases Section, Laboratory of Clinical Immunology and Microbiology, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Bethesda, MD, USA"
+    },
+    {
+      "name": "Moghadam Ahmadi, Amir",
+      "affiliation": "Neuroimmunological Diseases Section, Laboratory of Clinical Immunology and Microbiology, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Bethesda, MD, USA"
+    },
+    {
+      "name": "Kanu, Marie",
+      "affiliation": "Neuroimmunological Diseases Section, Laboratory of Clinical Immunology and Microbiology, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Bethesda, MD, USA"
+    },
+    {
+      "name": "Mejia, Yolanda",
+      "affiliation": "Neuroimmunological Diseases Section, Laboratory of Clinical Immunology and Microbiology, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Bethesda, MD, USA"
+    },
+    {
+      "name": "Mekasha, Emmanuel",
+      "affiliation": "Neuroimmunological Diseases Section, Laboratory of Clinical Immunology and Microbiology, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Bethesda, MD, USA"
+    },
+    {
+      "name": "Steltzner, Caledonia",
+      "affiliation": "Neuroimmunological Diseases Section, Laboratory of Clinical Immunology and Microbiology, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Bethesda, MD, USA"
+    },
+    {
+      "name": "Bielekova, Bibiana",
+      "affiliation": "Neuroimmunological Diseases Section, Laboratory of Clinical Immunology and Microbiology, National Institute of Allergy and Infectious Diseases, National Institutes of Health, Bethesda, MD, USA"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "multiple sclerosis",
+    "digital biomarkers",
+    "smartphone",
+    "motor sequencing",
+    "Luria fist-edge-palm test",
+    "NeuFun-TS"
+  ],
+  "version": "1.0.0"
+}
