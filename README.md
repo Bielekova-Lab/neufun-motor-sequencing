@@ -4,6 +4,8 @@ Code and de-identified data for
 
 > Kosa P, Moghadam Ahmadi A, Kanu M, Mejia Y, Mekasha E, Steltzner C, Bielekova B. *Digitizing Luria's fist-edge-palm test: smartphone motor sequencing captures deficits in movement timing and execution in multiple sclerosis.* PLOS Digital Health (revised manuscript, PDIG-D-26-01713).
 
+**Archived version:** https://doi.org/10.5281/zenodo.25242992 (Zenodo, release v1.0.0).
+
 The package reproduces every analysis, table and figure of the revised manuscript and its supplement from the data in `data/` and `input_raw/`.
 
 **Processing steps and parameters.** `scripts/pipeline_clean/PSEUDOCODE.md` describes every processing step, from the on-phone shape recognizer to the analysis datasets, together with a table of all parameters.
