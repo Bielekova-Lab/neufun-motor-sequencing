@@ -48,6 +48,9 @@ for (i in seq_len(nrow(letters_ad))) {
   ad <- image_annotate(ad, letters_ad$lab[i], size = 52, font = "Helvetica", weight = 400,
                        location = sprintf("+%d+%d", letters_ad$x[i], 20), color = "black")
 }
+# Panel a status bar: blank the Gmail notification logo (a trademark), measured
+# on the source at x 150-164, y 113-127; the white background is uniform there.
+ad <- image_composite(ad, image_blank(22, 22, "white"), offset = "+146+109")
 ad <- ad %>% image_resize(paste0(W_PX, "x"), filter = "Lanczos")
 e <- image_read(e_png) %>% image_resize(paste0(W_PX, "x"), filter = "Lanczos")
 
